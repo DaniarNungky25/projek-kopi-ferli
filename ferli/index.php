@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Metadata sesuai perintah -->
     <meta name="keywords" content="FerliCake, cake murah, toko roti,">
     <meta name="description" content="Website FerliCake">
 
@@ -17,7 +16,6 @@
 
 <body>
 
-    <!-- Navbar dengan class fixed-top agar tetap berada diatas meski halaman di scroll -->
     <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light p-100">
         <a class="navbar-brand" href="#">
             <img src="assets/logoo.jpg" width="30" height="30" class="d-inline-block align-top" alt="">
@@ -31,8 +29,6 @@
             <ul class="ml-auto navbar-nav">
                 <li class="nav-item active">
 
-                    <!-- Isi href dengan # dan id element agar ketika di klik halaman menuju ke element itu -->
-                    <!-- Tanda pagar untuk identifikasi bahwa itu adalah ID -->
                     <a class="nav-link" href="#banner">Home <span class="sr-only">(current)</span></a>
                 </li>
                 <li class="nav-item">
@@ -48,7 +44,6 @@
         </div>
     </nav>
 
-    <!-- Pastikan setiap sesi halaman punya id untuk digunakan di navigasi -->
     <!-- ID Element tidak perlu tanda pagar -->
     <div id="banner" class="carousel slide" data-ride="carousel">
         <ol class="carousel-indicators">
@@ -69,7 +64,6 @@
         <div class="row">
             <div class="col-lg-4">
 
-                <!-- Link juga dapat berbentuk card -->
                 <a href="#menu" class="card" style="width: 100%;">
                     <img src="assets/kopi.jpg" class="card-img-top" alt="Menu">
                     <a href="#menu" class="placeholder">Menu</a>
@@ -90,10 +84,8 @@
         </div>
     </div>
 
-    <!-- Bungkus dalam row untuk membagi bagian utama dan sidebar di kanan -->
     <div class="row">
 
-        <!-- Kolom pertama untuk bagian Menu dan Profile -->
         <div class="col-lg-8">
             <h2 id="menu" class="font-weight-normal p-50 text-center" style="padding-top: 100px;">Menu <b>Kami</b></h2>
             <div class="row p-50 mt-5" id="menu-section">
@@ -157,8 +149,6 @@
                 </div>
             </div>
 
-            <!-- Kenapa menggunakan padding atas bukan margin atas berkaitan dengan kerapian ketika dikunjungi menggunakan navigasi -->
-            <!-- Bukan cara terbaik tapi cara tercepat -->
             <h2 id="profile" class="font-weight-normal text-center p-50" style="padding-top: 100px;">Profil <b>Kami</b>
             </h2>
             <div class="p-50" style="padding-right: none;">
@@ -175,7 +165,6 @@
             </div>
         </div>
 
-        <!-- Kolom kedua untuk sidebar yang berisi ulasan pelanggann -->
         <div class="col-lg-4 p-3 bg-light pr-4" style="margin-top: 100px;">
             <div class="card mb-3" style="width: 100%;">
                 <div class="card-body">
@@ -301,4 +290,5 @@
 </body>
 
 </html>
+
 
